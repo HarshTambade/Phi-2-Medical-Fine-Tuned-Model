@@ -1,0 +1,17 @@
+[
+  {
+    "instruction": "What are common symptoms of type 2 diabetes?",
+    "input": "",
+    "output": "Increased thirst, frequent urination, fatigue, blurred vision, and slow healing."
+  },
+  {
+    "instruction": "Summarize metformin mechanism of action.",
+    "input": "",
+    "output": "Metformin reduces hepatic glucose production and increases insulin sensitivity in peripheral tissues."
+  },
+  {
+    "instruction": "List common side effects of aspirin.",
+    "input": "",
+    "output": "Gastrointestinal upset, bleeding risk, and allergic reactions in susceptible individuals."
+  }
+]
