@@ -1,8 +1,8 @@
-#🧠 Phi-2 Medical Fine-Tuned Model
+🧠 Phi-2 Medical Fine-Tuned Model
 
 This repository contains the fine-tuning pipeline, dataset preparation, and deployment steps for the model harshtambade/phi2-medical-finetuned, a domain-specialized variant of Microsoft’s Phi-2, fine-tuned on medical question–answering datasets like MedQuAD for better performance on clinical and healthcare-related reasoning tasks.
 
-##🚀 Project Overview
+🚀 Project Overview
 
 The project demonstrates instruction fine-tuning (SFT) of a compact transformer model (Phi-2) for medical question answering and reasoning tasks.
 
@@ -20,7 +20,7 @@ This repository includes:
 
 ✅ Inference testing via Hugging Face Inference API
 
-##🧩 Tech Stack
+🧩 Tech Stack
 Component	Technology
 Model	microsoft/phi-2
 
@@ -33,11 +33,11 @@ License	Apache 2.0
 Deployment	Hugging Face Hub
 🧬 Dataset
 
-##Name: MedQuAD (Medical Question Answering Dataset)
+Name: MedQuAD (Medical Question Answering Dataset)
 
 The dataset contains medical questions and expert-verified answers from trusted sources like NIH and PubMed.
 
-##📦 Dataset Format
+📦 Dataset Format
 
 Each data entry is converted into Instruction-Following format for fine-tuning:
 
@@ -160,5 +160,5 @@ Copyright 2025 Harsh Tambade
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 
-##🌟 Author
+🌟 Author
 👨‍💻 Harsh Tambade
